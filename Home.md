@@ -1,55 +1,19 @@
-# lwmqn-util
-Utility for LWMQN mqtt-shepherd server and mqtt-node client libraries.
-
-[![Travis branch](https://img.shields.io/travis/lwmqn/lwmqn-util/master.svg?maxAge=2592000)](https://travis-ci.org/lwmqn/lwmqn-util)
-[![npm](https://img.shields.io/npm/v/lwmqn-util.svg?maxAge=2592000)](https://www.npmjs.com/package/lwmqn-util)
-[![npm](https://img.shields.io/npm/l/lwmqn-util.svg?maxAge=2592000)](https://www.npmjs.com/package/lwmqn-util)
-
-<br />
-
-## Table of Contents
-
-1. [Overiew](#Overiew)  
-2. [Installation](#Installation)  
-3. [APIs](#APIs)  
-<br />
-
 <a name="Overiew"></a>  
 ## 1. Overview  
 
 **lwmqn-util** is a utility for Lightweight Mqtt Machine Network Server([mqtt-shepherd](https://github.com/lwmqn/mqtt-shepherd)) and Client([mqtt-node](https://github.com/lwmqn/mqtt-node))  modules. This utility provides some common methods of getting identifiers in string or in number, getting command ids, getting response codes, and tackling the path of resource alloaction.  
   
+<br />
+
 <a name="Installation"></a>
 ## 2. Installation
 
 > $ npm install lwmqn-util --save
   
+<br />
 
 <a name="APIs"></a>
 ## 3. APIs
-
-* [.getOid()](#API_getOid)
-* [.oidKey()](#API_oidKey)
-* [.oidNum()](#API_oidNum)
-* [.getRid()](#API_getRid)
-* [.ridKey()](#API_ridKey)
-* [.ridNum()](#API_ridNum)
-* [.getRspCode()](#API_getRspCode)
-* [.rspCodeKey()](#API_rspCodeKey)
-* [.rspCodeNum()](#API_rspCodeNum)
-* [.getCmd()](#API_getCmd)
-* [.cmdKey()](#API_cmdKey)
-* [.cmdNum()](#API_cmdNum)
-* [.createPath()](#API_createPath)
-* [.slashPath()](#API_slashPath)
-* [.dotPath()](#API_dotPath)
-* [.pathItems()](#API_pathItems)
-* [.buildPathValuePairs()](#API_buildPathValuePairs)
-* [.isGoodResponse()](#API_isGoodResponse)
-* [.getAccessCtrl()](#API_getAccessCtrl)
-* [.jsonify()](#API_jsonify)
-
-********************************************
 <a name="API_getOid"></a>
 ### .getOid(oid)
 > Returns an item of the Object identifier.
