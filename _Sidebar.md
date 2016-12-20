@@ -1,6 +1,5 @@
 **[1. Overview](#Overview)**  
 **[2. Installation](#Installation)**  
-  
 **[3. APIs](#APIs)**  
 - [.getOid()](#API_getOid)
 - [.oidKey()](#API_oidKey)
