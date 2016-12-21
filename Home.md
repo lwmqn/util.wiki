@@ -14,7 +14,9 @@
 
 <a name="APIs"></a>
 ## 3. APIs
+
 <a name="API_getOid"></a>
+<br />
 ### .getOid(oid)
 > Returns an item of the Object identifier.
 
@@ -40,8 +42,9 @@ ut.getOid('9999');         // undefined
 ut.getOid(9999);           // undefined 
 ```
   
-********************************************
 <a name="API_oidKey"></a>
+<br />
+********************************************
 ### .oidKey(oid)
 > Returns the string of an Object identifier.
 
@@ -65,8 +68,9 @@ ut.oidKey('9999');         // '9999'
 ut.oidKey(9999);           // 9999
 ```
   
-********************************************
 <a name="API_oidNum"></a>
+<br />
+********************************************
 ### .oidNum(oid)
 > Returns the number of an Object identifier.
 
@@ -90,8 +94,9 @@ ut.oidKey('9999');         // 9999
 ut.oidKey(9999);           // 9999
 ```
   
-********************************************
 <a name="API_getRid"></a>
+<br />
+********************************************
 ### .getRid([oid,] rid)
 > Returns an item of the Resource identifier.  
 > To query a **Resource id specific to an Object**, both `oid` and `rid` should be given.  
@@ -122,8 +127,9 @@ ut.getRid(5750);                          // { key: 'appType', value: 5700 }
 ut.getRid('5750');                        // { key: 'appType', value: 5750 }
 ```
   
-********************************************
 <a name="API_ridKey"></a>
+<br />
+********************************************
 ### .ridKey([oid ,] rid)
 > Returns the string of an Resource identifier.
 
@@ -156,8 +162,9 @@ ut.ridKey('no_such_rid');                  // 'no_such_rid'
 ut.ridKey(3303, 'no_such_id');             // 'no_such_id'
 ```
   
-********************************************
 <a name="API_ridNum"></a>
+<br />
+********************************************
 ### .ridNum([oid ,] rid)
 > Returns the number of an Resource identifier.
 
@@ -192,8 +199,9 @@ ut.ridNum(99999);                          // 99999 (no such rid)
 ut.ridNum(3303, 7654);                     // 7654  (no such rid)
 ```
   
-********************************************
 <a name="API_getRspCode"></a>
+<br />
+********************************************
 ### .getRspCode(code)
 > Returns an item of the Response code.
 
@@ -213,8 +221,9 @@ ut.getRspCode(400);           // { key: 'BadRequest', value: 400 }
 ut.getRspCode(302);           // undefined 
 ```
   
-********************************************
 <a name="API_rspCodeKey"></a>
+<br />
+********************************************
 ### .rspCodeKey(code)
 > Returns the string of an Response code.
 
@@ -234,8 +243,9 @@ ut.rspCodeKey(400);           // 'BadRequest'
 ut.rspCodeKey(302);           // undefined 
 ```
   
-********************************************
 <a name="API_rspCodeNum"></a>
+<br />
+********************************************
 ### .rspCodeNum(code)
 > Returns the number of an Response code.
 
@@ -255,8 +265,9 @@ ut.rspCodeKey(400);           // 400
 ut.rspCodeKey(302);           // undefined 
 ```
   
-********************************************
 <a name="API_getCmd"></a>
+<br />
+********************************************
 ### .getCmd(cmd)
 > Returns an item of the command idetifier.
 
@@ -288,8 +299,9 @@ ut.getCmd(5);   // { key: 'observe', value: 5 }
 ut.getCmd(6);   // { key: 'execute', value: 6 }
 ```
   
-********************************************
 <a name="API_cmdKey"></a>
+<br />
+********************************************
 ### .cmdKey(cmd)
 > Returns the string of an command identifier.
 
@@ -310,8 +322,9 @@ ut.cmdKey('no_such_cmd'); // undefined
 ut.cmdKey(22);            // undefined 
 ```
   
-********************************************
 <a name="API_cmdNum"></a>
+<br />
+********************************************
 ### .cmdNum(cmd)
 > Returns the number of an command identifier.
 
@@ -332,8 +345,9 @@ ut.cmdKey('no_such_cmd'); // undefined
 ut.cmdKey(22);            // undefined 
 ```
   
-********************************************
 <a name="API_createPath"></a>
+<br />
+********************************************
 ### .createPath(cnnt, ...)
 > Returns a path string in conjunction of the given connector.
 
@@ -353,8 +367,9 @@ ut.createPath('.', 'dev', 0, 'sensor');          // 'dev.0.sensor'
 ut.createPath('/', 'dev', 0, 'sensor', 'value'); // 'dev/0/sensor/value'
 ```
   
-********************************************
 <a name="API_slashPath"></a>
+<br />
+********************************************
 ### .slashPath(path)
 > Returns a path with '/' separator.
 
@@ -375,8 +390,9 @@ ut.slashPath('/dev.0.sensor/value/');   // 'dev/0/sensor/value'
 ut.slashPath('/dev/0/sensor/value/');   // 'dev/0/sensor/value'
 ```
   
-********************************************
 <a name="API_dotPath"></a>
+<br />
+********************************************
 ### .dotPath(path)
 > Returns a path with '.' separator.
 
@@ -397,8 +413,9 @@ ut.dotPath('/dev.0.sensor/value/');   // 'dev.0.sensor.value'
 ut.dotPath('/dev/0/sensor/value/');   // 'dev.0.sensor.value'
 ```
   
-********************************************
 <a name="API_pathItems"></a>
+<br />
+********************************************
 ### .pathItems(path)
 > Returns an array of words that are separated by `'.'` or `'/'`.
 
@@ -419,8 +436,9 @@ ut.pathItems('/dev.0.sensor/value/');   // [ 'dev', '0', 'sensor', 'value' ]
 ut.pathItems('/dev/0/sensor/value/');   // [ 'dev', '0', 'sensor', 'value' ]
 ```
   
-********************************************
 <a name="API_buildPathValuePairs"></a>
+<br />
+********************************************
 ### .buildPathValuePairs(rootPath, obj)
 > Returns an object in path-value pair.  
 
@@ -467,8 +485,9 @@ var newObj = ut.buildPathValuePairs('/dev/0', myObj);
 // }
 ```
   
-********************************************
 <a name="API_isGoodResponse"></a>
+<br />
+********************************************
 ### .isGoodResponse(status)
 > Check if a status code is a good response. The good responses are those with status codes in either one of
 > 200, 201, 202, 204, and 205.
@@ -490,8 +509,9 @@ ut.isGoodResponse('NotFound');  // false
 ut.isGoodResponse(409);         // false
 ```
   
-********************************************
 <a name="API_getAccessCtrl"></a>
+<br />
+********************************************
 ### .getAccessCtrl()
 > Get the access control flag of an Resource. Please refer to [lwm2m-id documentation](https://github.com/simenkid/lwm2m-id#getrdefoid-rid).
 
@@ -512,8 +532,9 @@ ut.getAccessCtrl('lightCtrl', 5850);            // 'RW'
 ut.getAccessCtrl('xxxx', 1234);                 // undfined
 ```
   
-********************************************
 <a name="API_jsonify"></a>
+<br />
+********************************************
 ### .jsonify(str)
 > Jsonify a string into a Javascript object.  
 
